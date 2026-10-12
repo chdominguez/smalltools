@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small Tools — software for scientists and solo operators</title>
+<meta name="description" content="Developer tools and templates for drug discovery and small businesses. Built and sold by Christian Dominguez, Barcelona.">
+<style>
+:root{--bg:#fff;--fg:#14181f;--muted:#5b6471;--line:#e3e7ec;--card:#f7f9fb;--accent:#1f6feb;--code:#f2f4f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#e8ecf1;--muted:#99a3b0;--line:#232a33;--card:#161b22;--accent:#58a6ff;--code:#161b22}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:22px;margin:48px 0 8px;letter-spacing:-.01em}
+h3{font-size:17px;margin:0 0 4px}
+.lead{color:var(--muted);font-size:18px;margin:0;max-width:62ch}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:600}
+.sub{color:var(--muted);margin:4px 0 0;font-size:15px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:20px}
+.card{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:18px}
+.price{font-weight:650;font-size:15px;white-space:nowrap}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.card p{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:2px 9px;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:14px;display:block;overflow-x:auto}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:14px;overflow-x:auto;font-size:13.5px;margin:14px 0 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+a{color:var(--accent)}
+ul{padding-left:20px}li{margin:5px 0}
+footer{margin-top:64px;padding:26px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Independent software · Barcelona, Spain</p>
+  <h1>Small tools for scientists and solo operators</h1>
+  <p class="lead">Small, self-contained software products: a drug-discovery toolkit for Claude Code, and three templates for people running a business on their own. One-time purchase, no subscription, source included.</p>
+</header>
+
+<h2>Products</h2>
+<p class="sub">All are digital downloads, delivered as a zip immediately after purchase. All are written by me and licensed per seat. No subscriptions.</p>
+
+<div class="grid">
+  <div class="card">
+    <div class="row"><h3>chemkit Pro</h3><span class="price">€49</span></div>
+    <p>Five drug-discovery skills for Claude Code: compound triage, ADMET risk screening, PDB preparation for docking, SAR analysis, and literature scouting. Built on RDKit and the public ChEMBL, PubMed and RCSB APIs.</p>
+    <p><strong>For:</strong> medicinal chemists, computational chemists and biotech R&amp;D teams.</p>
+    <span class="tag">Team licence (10 seats) €199</span>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Demand Radar</h3><span class="price">€19</span></div>
+    <p>A command-line tool that searches public Bluesky and Reddit feeds for people asking for software that does not exist yet, and writes a ranked digest. Read-only: it never posts and never logs in.</p>
+    <p><strong>For:</strong> indie developers and founders looking for product ideas.</p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Freelancer Client OS</h3><span class="price">€15</span></div>
+    <p>One spreadsheet to run a freelance business: clients, projects, time tracking, invoices, pipeline and a dashboard. Works in Excel 365, Excel 2019+ and Google Sheets. Ships with example data and a blank copy.</p>
+    <p><strong>For:</strong> freelancers and one-person consultancies.</p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Mail Merge Kit</h3><span class="price">€12</span></div>
+    <p>Turn spreadsheet rows into personalised documents, PDFs and emails. Google Sheets add-on and a local Python CLI. Defaults to draft-only and dry-run, so nothing sends by accident.</p>
+    <p><strong>For:</strong> small businesses sending invoices, certificates or contracts in bulk.</p>
+  </div>
+</div>
+
+<h2>Try it before buying</h2>
+<p class="sub">A free, open-source version of the compound triage skill is published on GitHub under the MIT licence. It installs in one command and needs no account.</p>
+<pre><code>/plugin marketplace add chdominguez/chemkit-lite
+/plugin install chemkit-lite@chemkit</code></pre>
+<p class="note">Source: <a href="https://github.com/chdominguez/chemkit-lite">github.com/chdominguez/chemkit-lite</a></p>
+
+<h2>Example output</h2>
+<p class="sub">chemkit Pro screening four known drugs for developability problems. Every number comes from a deterministic, self-tested script — nothing is generated by a language model.</p>
+<table>
+<tr><th>Compound</th><th>logS (ESOL)</th><th>Solubility</th><th>Oral absorption</th><th>BBB</th><th>hERG risk</th><th>Flags</th></tr>
+<tr><td>terfenadine</td><td>−6.68</td><td>very low</td><td>poor</td><td>unlikely</td><td>high</td><td>poor solubility; poor absorption; hERG; Pfizer 3/75</td></tr>
+<tr><td>imatinib</td><td>−5.81</td><td>low</td><td>good</td><td>unlikely</td><td>high</td><td>poor solubility; hERG</td></tr>
+<tr><td>diazepam</td><td>−3.97</td><td>moderate</td><td>good</td><td>likely</td><td>low</td><td>Pfizer 3/75</td></tr>
+<tr><td>caffeine</td><td>−0.87</td><td>high</td><td>good</td><td>unlikely</td><td>low</td><td>—</td></tr>
+</table>
+<p class="note">Terfenadine was withdrawn from the market over QT prolongation, so the hERG rule reproduces a known clinical outcome. These are published prioritisation heuristics (Delaney ESOL, Egan, Pfizer 3/75, GSK 4/400), not measured or machine-learned ADMET values, and the tool says so in its own output.</p>
+
+<h2>Licence and delivery</h2>
+<ul>
+  <li>One-time purchase. No subscriptions, no recurring billing.</li>
+  <li>Delivered as a zip download immediately after payment.</li>
+  <li>Single-seat licence is for one person; the team licence covers up to 10 people in one organisation. Redistribution is not permitted.</li>
+  <li>Written entirely by me. Open-source dependencies (RDKit, openpyxl) are used under their own licences and are installed by the buyer, not redistributed.</li>
+  <li>Support and updates by email, or via GitHub issues for the free edition.</li>
+</ul>
+
+<footer>
+  <strong>Christian Dom&iacute;nguez</strong> &middot; Barcelona, Spain<br>
+  <a href="mailto:chistiandd@gmail.com">chistiandd@gmail.com</a> &middot;
+  <a href="https://github.com/chdominguez">GitHub</a> &middot;
+  <a href="https://bsky.app/profile/launchscience.bsky.social">Bluesky</a>
+</footer>
+
+</div>
+</body>
+</html>
